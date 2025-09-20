@@ -1,0 +1,9 @@
+requires 'Mojolicious', '9.0';
+requires 'DBI', '1.643';
+requires 'DBD::Pg', '3.0';
+requires 'JSON::XS', '4.0';
+requires 'Try::Tiny', '0.30';
+requires 'DateTime', '1.54';
+requires 'DateTime::Format::ISO8601', '0.08';
+requires 'LWP::UserAgent', '6.0';
+requires 'UUID::Tiny', '1.04';

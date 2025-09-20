@@ -1,0 +1,28 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+CLAUDE.md
+
+# Logs
+*.log
+*.tmp
+
+# Local development
+.DS_Store
+*.swp
+*.swo
+
+# Perl local libraries (will be installed in container)
+/Users/*/perl5/
+local/
+
+# Docker
+Dockerfile
+.dockerignore
+
+# IDE files
+.vscode/
+.idea/
